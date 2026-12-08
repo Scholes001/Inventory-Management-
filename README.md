@@ -1,17 +1,25 @@
-# bloombyte_inventory_application
+# Inventory Management System
 
-A new Flutter project.
+## About the Project
+The Inventory Management System is an application developed to help businesses manage their products, monitor stock levels, and track inventory transactions efficiently.
+
+## Features
+- User authentication.
+- Product and category management.
+- Stock-in and stock-out tracking.
+- Inventory monitoring.
+- Product request and approval management.
+- Inventory records and reporting.
+
+## Technologies Used
+- Flutter
+- Dart
+- Firebase
 
 ## Getting Started
+1. Clone this repository.
+2. Navigate to the project directory.
+3. Run `flutter pub get` to install dependencies.
+4. Configure Firebase.
+5. Run `flutter run` to launch the application.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
